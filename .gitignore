@@ -1,0 +1,11 @@
+# downloaded snapshots and generated inspection outputs
+data/raw/*
+!data/raw/.gitkeep
+data/derived/
+data/processed/
+previews/
+output/
+.browser-tools/
+.Rhistory
+.RData
+.Rproj.user/
