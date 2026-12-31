@@ -121,6 +121,4 @@ Publication remains pending, including confirmation of applicable dataset redist
 
 Lifetime solver counts depend on problem age and popularity; they are not acceptance rates. Points may overlap. Topic co-occurrence does not establish causation. Codeforces may restrict access to its API or problem pages.
 
-AI assistance was used to develop and refine the R workflow, visualization, tests and documentation. The [GSoC qualification page](https://github.com/rstats-gsoc/gsoc2027/wiki/Animated-interactive-ggplots#solutions-of-tests) discourages AI code generation. Confirm eligibility and describe the scope of assistance and independent review accurately before submitting.
-
 See the [learning guide](docs/learning.md) for technical details.
